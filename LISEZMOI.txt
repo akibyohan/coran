@@ -1,0 +1,12 @@
+Coran et tafsir Ibn Kathir — application web
+
+Mise en ligne gratuite avec GitHub Pages :
+1. Créez un compte sur https://github.com (gratuit) et connectez-vous.
+2. En haut à droite : « + » puis « New repository ». Nom : coran (par exemple). Choisissez « Public ». Cliquez « Create repository ».
+3. Sur la page du dépôt : lien « uploading an existing file ». Glissez TOUT le contenu de ce dossier (index.html, icon.png, .nojekyll, les dossiers data et fonts). Cliquez « Commit changes ».
+4. Onglet « Settings » puis « Pages » (menu de gauche). Source : « Deploy from a branch ». Branche : « main », dossier « / (root) ». Cliquez « Save ».
+5. Après une à deux minutes, l'adresse s'affiche en haut de cette page : https://VOTRE-NOM.github.io/coran/
+
+Mises à jour : quand une nouvelle version vous est envoyée, refaites l'étape 3 (« Add file » puis « Upload files ») avec les nouveaux fichiers ; ils remplacent les anciens.
+
+Audio : lu verset par verset directement depuis everyayah.com (connexion internet nécessaire).

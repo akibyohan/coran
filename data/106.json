@@ -1,0 +1,128 @@
+{
+ "n": 106,
+ "name": "Quraysh",
+ "fr_name": "Les Quraych",
+ "type": "mecquoise",
+ "ar": [
+  "لِإِيلَٰفِ قُرَيۡشٍ",
+  "إِۦلَٰفِهِمۡ رِحۡلَةَ ٱلشِّتَآءِ وَٱلصَّيۡفِ",
+  "فَلۡيَعۡبُدُواْ رَبَّ هَٰذَا ٱلۡبَيۡتِ",
+  "ٱلَّذِيٓ أَطۡعَمَهُم مِّن جُوعٖ وَءَامَنَهُم مِّنۡ خَوۡفِۭ"
+ ],
+ "tl": [
+  "Lieelafi qurayshin",
+  "Eelafihim rihlata alshshitai waalssayfi",
+  "FalyaAAbudoo rabba hatha albayti",
+  "Allathee atAAamahum min jooAAin waamanahum min khawfin"
+ ],
+ "tl_src": "Tanzil.net (en.transliteration)",
+ "fr": [
+  "A cause du pacte des Coraïch",
+  "De leur pacte [concernant] les voyages d'hiver et d'été",
+  "Qu'ils adorent donc le Seigneur de cette Maison [la Ka'ba]",
+  "qui les a nourris contre la faim et rassurés de la crainte"
+ ],
+ "fr_src": "Traduction du sens des versets : Muhammad Hamidullah (source : Tanzil.net)",
+ "intro": [
+  {
+   "t": "p",
+   "x": "Ibn Kathir écrit : « Elle est mecquoise. »"
+  }
+ ],
+ "v": [
+  [
+   {
+    "t": "h3",
+    "x": "Le lien avec la sourate de l'Éléphant"
+   },
+   {
+    "t": "p",
+    "x": "Cette sourate est séparée de celle qui la précède dans le Muṣḥaf de référence : ils ont écrit entre les deux la ligne « Bismi llâhi r-raḥmâni r-raḥîm », même si elle est liée à celle qui la précède, comme l'ont déclaré Muḥammad ibn Isḥâq et ‘Abd ar-Raḥmân ibn Zayd ibn Aslam. Car le sens, selon eux deux, est : Nous avons retenu l'éléphant loin de La Mecque et Nous avons fait périr ses gens « li-îlâfi quraysh », c'est-à-dire pour leur union et leur rassemblement dans leur cité, en sécurité."
+   },
+   {
+    "t": "p",
+    "x": "Et on a dit : ce qui est visé est ce à quoi ils étaient habitués : le voyage en hiver vers le Yémen, et en été vers le Châm, pour le commerce et autre chose ; puis ils revenaient à leur cité, en sécurité dans leurs voyages, en raison de leur grandeur auprès des gens, parce qu'ils étaient les habitants du sanctuaire d'Allah. Quiconque les connaissait les respectait ; bien plus, quiconque se joignait à eux et voyageait avec eux était en sécurité grâce à eux."
+   },
+   {
+    "t": "p",
+    "x": "Telle était leur situation dans leurs voyages, en hiver et en été. Quant à leur séjour dans la cité, c'est comme Allah a dit :"
+   },
+   {
+    "t": "q",
+    "ar": "أَوَلَمۡ يَرَوۡاْ أَنَّا جَعَلۡنَا حَرَمًا ءَامِنٗا وَيُتَخَطَّفُ ٱلنَّاسُ مِنۡ حَوۡلِهِمۡۚ أَفَبِٱلۡبَٰطِلِ يُؤۡمِنُونَ وَبِنِعۡمَةِ ٱللَّهِ يَكۡفُرُونَ ﴿٦٧﴾",
+    "fr": "Ne voient-ils pas que vraiment Nous avons fait un sanctuaire sûr [la Mecque], alors que tout autour d'eux on enlève les gens? Croiront-ils donc au faux et nieront-ils les bienfaits d'Allah",
+    "ref": "al-‘Ankabût 29:67",
+    "part": false
+   }
+  ],
+  [
+   {
+    "t": "p",
+    "x": "C'est pourquoi Il a dit « li-îlâfi quraysh, îlâfihim » : le second est une apposition au premier, qui l'explique. C'est pourquoi Il a dit : « îlâfihim riḥlata sh-shitâ’i wa ṣ-ṣayf »."
+   },
+   {
+    "t": "p",
+    "x": "Ibn Jarir a dit : l'avis juste est que le « lâm » est le lâm de l'étonnement ; c'est comme s'Il disait : « Étonnez-vous de l'îlâf de Quraych et de Mon bienfait envers eux en cela. » Il a dit : et cela, en raison du consensus des musulmans sur le fait que ce sont deux sourates séparées et indépendantes."
+   }
+  ],
+  [
+   {
+    "t": "h3",
+    "x": "Adorer le Seigneur de la Maison"
+   },
+   {
+    "t": "p",
+    "x": "Puis Il les a guidés à remercier pour ce bienfait immense, en disant : « fa l-ya‘budû rabba hâdhâ l-bayt », c'est-à-dire qu'ils L'adorent Lui seul, de même qu'Il leur a fait un sanctuaire sûr et une Maison sacrée, comme Il a dit, exalté soit-Il :"
+   },
+   {
+    "t": "q",
+    "ar": "إِنَّمَآ أُمِرۡتُ أَنۡ أَعۡبُدَ رَبَّ هَٰذِهِ ٱلۡبَلۡدَةِ ٱلَّذِي حَرَّمَهَا وَلَهُۥ كُلُّ شَيۡءٖۖ وَأُمِرۡتُ أَنۡ أَكُونَ مِنَ ٱلۡمُسۡلِمِينَ ﴿٩١﴾",
+    "fr": "«Il m'a été seulement commandé d'adorer le Seigneur de cette Ville (la Mecque) qu'Il a sanctifiée, - et à Lui toute chose - et il m'a été commandé d'être du nombre des Musulmans",
+    "ref": "an-Naml 27:91",
+    "part": false
+   }
+  ],
+  [
+   {
+    "t": "p",
+    "x": "« Alladhî aṭ‘amahum min jû‘ » : c'est-à-dire qu'Il est le Seigneur de la Maison, et que c'est Lui qui les a nourris contre la faim. « Wa âmanahum min khawf » : c'est-à-dire qu'Il leur a accordé par Sa grâce la sécurité et l'aisance ; qu'ils L'adorent donc Lui seul, sans associé, et qu'ils n'adorent en dehors de Lui ni idole, ni rival, ni statue."
+   },
+   {
+    "t": "p",
+    "x": "C'est pourquoi, à quiconque répond à cet ordre, Allah réunit la sécurité de ce monde et la sécurité de l'au-delà ; et à quiconque Lui désobéit, Il les retire, comme Il a dit, exalté soit-Il :"
+   },
+   {
+    "t": "q",
+    "ar": "وَضَرَبَ ٱللَّهُ مَثَلٗا قَرۡيَةٗ كَانَتۡ ءَامِنَةٗ مُّطۡمَئِنَّةٗ يَأۡتِيهَا رِزۡقُهَا رَغَدٗا مِّن كُلِّ مَكَانٖ فَكَفَرَتۡ بِأَنۡعُمِ ٱللَّهِ فَأَذَٰقَهَا ٱللَّهُ لِبَاسَ ٱلۡجُوعِ وَٱلۡخَوۡفِ بِمَا كَانُواْ يَصۡنَعُونَ ﴿١١٢﴾ وَلَقَدۡ جَآءَهُمۡ رَسُولٞ مِّنۡهُمۡ فَكَذَّبُوهُ فَأَخَذَهُمُ ٱلۡعَذَابُ وَهُمۡ ظَٰلِمُونَ ﴿١١٣﴾",
+    "fr": "Et Allah propose en parabole une ville: elle était en sécurité, tranquille; sa part de nourriture lui venait de partout en abondance. Puis elle se montra ingrate aux bienfaits d'Allah. Allah lui fit alors goûter la violence de la faim et de la peur [en punition] de ce qu'ils faisaient En effet, un Messager des leurs est venu à eux, mais ils l'ont traité de menteur. Le châtiment, donc, les saisit parce qu'ils étaient injustes",
+    "ref": "an-Naḥl 16:112-113",
+    "part": false
+   },
+   {
+    "t": "p",
+    "x": "Ibn Abî Ḥâtim a rapporté qu'il a entendu le Messager d'Allah ﷺ dire :"
+   },
+   {
+    "t": "h",
+    "ar": "لإيلاف قريش إيلافهم رحلة الشتاء والصيف، ويحكم يا معشر قريش، اعبدوا رب هذا البيت الذي أطعمكم من جوع وآمنكم من خوف",
+    "fr": "« A cause du pacte des Coraïch, de leur pacte [concernant] les voyages d'hiver et d'été. » Malheur à vous, ô gens de Quraych ! Adorez le Seigneur de cette Maison, qui vous a nourris contre la faim et vous a rassurés de la crainte.",
+    "ref": "Ibn Abî Ḥâtim, d'après Usâma ibn Zayd — Ibn Kathir précise que le juste est : d'après Asmâ’ bint Yazîd",
+    "g": "none",
+    "gt": "Grade non précisé par Ibn Kathir"
+   },
+   {
+    "t": "p",
+    "x": "Fin du tafsir de la sourate Quraysh, à Allah la louange et la grâce."
+   }
+  ]
+ ],
+ "notes": [
+  "Méthode : traduction faite depuis l'arabe d'Ibn Kathir (édition Dar Ibn Hazm, p. 2034-2035), puis comparée à Harakat et à la traduction anglaise (Darussalam) ; une phrase n'est gardée que si tout son contenu est confirmé par au moins l'une des deux, sinon elle est supprimée en entier. Pour les hadiths, quand le sens est le même en arabe et dans l'une des traductions, le hadith est gardé avec ma traduction de l'arabe. Versets (y compris à l'intérieur d'un hadith) : texte uthmani et traduction de Muhammad Hamidullah (Tanzil.net). Degrés des hadiths : uniquement ceux que donne Ibn Kathir. Quand ma traduction de l'arabe concorde avec celle de Harakat mais que l'anglais diffère, c'est la version confirmée par Harakat qui est préférée (l'anglais est lui-même une traduction, ce qui ferait une double traduction). Les hadiths qu'Ibn Kathir juge faibles (ḍa‘îf) ou rejetés (munkar) ne sont pas mentionnés.",
+  "Désaccords et passages retirés, à trancher par toi :",
+  "— Hadith « Malheur à vous, ô gens de Quraych… » : Harakat l'attribue à Usâma ibn Zayd, comme le texte imprimé ; Ibn Kathir ajoute que c'est une erreur de copie et que le juste est « d'après Asmâ’ bint Yazîd ». Cette remarque n'est dans aucune traduction, mais elle est indiquée dans la source du hadith pour ne pas l'attribuer à tort. Ibn Kathir ne donne pas de degré.",
+  "— « تفضل عليهم بالأمن والرخص » : l'anglais traduit « la sécurité et la douceur » ; « ar-rukhṣ » désigne l'aisance (des prix bas). La phrase est gardée car le reste est confirmé ; à vérifier par toi.",
+  "— Retirés car absents des deux traductions : le hadith d'Umm Hâni’ (« Allah a préféré Quraych par sept qualités », qu'Ibn Kathir dit gharîb), et la version courte d'Asmâ’ bint Yazîd (« Malheur à votre mère, Quraych »)."
+ ],
+ "source": "Tafsîr al-Qur’ân al-‘Aẓîm d'Ibn Kathir, éd. Dar Ibn Hazm, p. 2034-2035. Traduction française faite depuis l'arabe, sans les chaînes de transmission ; sens vérifié avec la traduction d'Ahmad Harakat et la traduction anglaise abrégée (Darussalam) ; seules les phrases confirmées sont gardées.",
+ "verified2": true
+}

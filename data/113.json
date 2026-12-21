@@ -1,0 +1,259 @@
+{
+ "n": 113,
+ "name": "al-Falaq",
+ "fr_name": "L'Aube naissante",
+ "type": "médinoise selon Ibn Kathir",
+ "ar": [
+  "قُلۡ أَعُوذُ بِرَبِّ ٱلۡفَلَقِ",
+  "مِن شَرِّ مَا خَلَقَ",
+  "وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ",
+  "وَمِن شَرِّ ٱلنَّفَّـٰثَٰتِ فِي ٱلۡعُقَدِ",
+  "وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ"
+ ],
+ "tl": [
+  "Qul aAAoothu birabbi alfalaqi",
+  "Min sharri ma khalaqa",
+  "Wamin sharri ghasiqin itha waqaba",
+  "Wamin sharri alnnaffathati fee alAAuqadi",
+  "Wamin sharri hasidin itha hasada"
+ ],
+ "tl_src": "Tanzil.net (en.transliteration)",
+ "fr": [
+  "Dis: «Je cherche protection auprès du Seigneur de l'aube naissante",
+  "contre le mal des êtres qu'Il a créés",
+  "contre le mal de l'obscurité quand elle s'approfondit",
+  "contre le mal de celles qui soufflent [les sorcières] sur les nœuds",
+  "et contre le mal de l'envieux quand il envie»"
+ ],
+ "fr_src": "Traduction du sens des versets : Muhammad Hamidullah (source : Tanzil.net)",
+ "intro": [
+  {
+   "t": "h3",
+   "x": "Les deux sourates protectrices (al-Mu‘awwidhatân)"
+  },
+  {
+   "t": "p",
+   "x": "Ibn Kathir commente ensemble les deux dernières sourates, et il écrit : « Elles sont toutes deux médinoises. »"
+  },
+  {
+   "t": "p",
+   "x": "Muslim a dit dans son Ṣaḥîḥ : d'après ‘Uqba ibn ‘Âmir, le Messager d'Allah ﷺ a dit :"
+  },
+  {
+   "t": "h",
+   "ar": "ألم تر آيات أنزلت هذه الليلة لم ير مثلهن قط: قل أعوذ برب الفلق، وقل أعوذ برب الناس",
+   "fr": "N'as-tu pas vu des versets qui ont été révélés cette nuit, dont on n'a jamais vu de semblables : « Qul a‘ûdhu bi-rabbi l-falaq » et « Qul a‘ûdhu bi-rabbi n-nâs » ?",
+   "ref": "Muslim, d'après ‘Uqba ibn ‘Âmir",
+   "g": "sahih",
+   "gt": "Ṣaḥîḥ — rapporté par Muslim ; at-Tirmidhi : ḥasan ṣaḥîḥ"
+  },
+  {
+   "t": "p",
+   "x": "Aḥmad l'a rapporté, ainsi que Muslim aussi, at-Tirmidhi et an-Nasâ’î, d'après ‘Uqba. At-Tirmidhi a dit : ḥasan ṣaḥîḥ."
+  },
+  {
+   "t": "p",
+   "x": "Autre voie : l'imam Aḥmad a rapporté que ‘Uqba ibn ‘Âmir a dit : pendant que je menais la monture du Messager d'Allah ﷺ dans l'un de ces défilés de montagne, il me dit :"
+  },
+  {
+   "t": "h",
+   "ar": "يا عقبة، ألا تركب؟",
+   "fr": "Ô ‘Uqba, ne vas-tu pas monter ?",
+   "ref": "Aḥmad, d'après ‘Uqba ibn ‘Âmir",
+   "g": "none",
+   "gt": "Grade non précisé par Ibn Kathir"
+  },
+  {
+   "t": "p",
+   "x": "Il dit : je craignis alors que ce soit une désobéissance. Il dit : le Messager d'Allah ﷺ descendit, et je montai un court moment, puis il monta, puis il dit :"
+  },
+  {
+   "t": "h",
+   "ar": "يا عقيب، ألا أعلمك سورتين من خير سورتين قرأ بهما الناس؟",
+   "fr": "Ô ‘Uqayb, ne t'enseignerai-je pas deux sourates parmi les meilleures sourates que les gens ont récitées ?",
+   "ref": "Aḥmad, d'après ‘Uqba ibn ‘Âmir",
+   "g": "none",
+   "gt": "Grade non précisé par Ibn Kathir"
+  },
+  {
+   "t": "p",
+   "x": "Je dis : « Si, ô Messager d'Allah. » Il me fit alors réciter « Qul a‘ûdhu bi-rabbi l-falaq » et « Qul a‘ûdhu bi-rabbi n-nâs ». Puis la prière fut annoncée ; le Messager d'Allah ﷺ s'avança et les récita, puis il passa près de moi et dit :"
+  },
+  {
+   "t": "h",
+   "ar": "كيف رأيت يا عقيب؟ اقرأ بهما كلما نمت وكلما قمت",
+   "fr": "Qu'en as-tu vu, ô ‘Uqayb ? Récite-les chaque fois que tu te couches et chaque fois que tu te lèves.",
+   "ref": "Aḥmad, d'après ‘Uqba ibn ‘Âmir",
+   "g": "none",
+   "gt": "Grade non précisé par Ibn Kathir"
+  },
+  {
+   "t": "p",
+   "x": "An-Nasâ’î l'a rapporté, et Abû Dâwûd et an-Nasâ’î l'ont aussi rapporté, d'après ‘Uqba."
+  }
+ ],
+ "v": [
+  [
+   {
+    "t": "h3",
+    "x": "Le sens de « al-falaq »"
+   },
+   {
+    "t": "p",
+    "x": "Ibn Abî Ḥâtim a rapporté que Jâbir a dit : « Al-falaq : c'est l'aube (aṣ-ṣubḥ). » Al-‘Awfî a rapporté qu'Ibn Abbas a dit : « Al-falaq : l'aube. » Et il a été rapporté de même de Mujâhid, Sa‘îd ibn Jubayr, ‘Abdullah ibn Muḥammad ibn ‘Aqîl, al-Ḥasan, Qatâda, Muḥammad ibn Ka‘b al-Quraẓî, Ibn Zayd, et de Mâlik d'après Zayd ibn Aslam. Al-Quraẓî, Ibn Zayd et Ibn Jarir ont dit : c'est comme Sa parole, exalté soit-Il :"
+   },
+   {
+    "t": "q",
+    "ar": "فَالِقُ ٱلۡإِصۡبَاحِ وَجَعَلَ ٱلَّيۡلَ سَكَنٗا وَٱلشَّمۡسَ وَٱلۡقَمَرَ حُسۡبَانٗاۚ ذَٰلِكَ تَقۡدِيرُ ٱلۡعَزِيزِ ٱلۡعَلِيمِ ﴿٩٦﴾",
+    "fr": "Fendeur de l'aube, Il a fait de la nuit une phase de repos; le soleil et la lune pour mesurer le temps. Voilà l'ordre conçu par le Puissant, l'Omniscient",
+    "ref": "al-An‘âm 6:96",
+    "part": false
+   },
+   {
+    "t": "p",
+    "x": "‘Alî ibn Abî Ṭalḥa a rapporté qu'Ibn Abbas a dit : « Al-falaq : la création. »"
+   },
+   {
+    "t": "p",
+    "x": "Ibn Jarir a dit : l'avis juste est le premier, à savoir que c'est l'aube qui se fend."
+   }
+  ],
+  [
+   {
+    "t": "h3",
+    "x": "« Contre le mal de ce qu'Il a créé »"
+   },
+   {
+    "t": "p",
+    "x": "C'est-à-dire : contre le mal de toutes les créatures. Thâbit al-Bunânî et al-Ḥasan al-Baṣrî ont dit : « L'Enfer, Iblîs et sa descendance, parmi ce qu'Il a créé. »"
+   }
+  ],
+  [
+   {
+    "t": "h3",
+    "x": "Le sens de « ghâsiq idhâ waqab »"
+   },
+   {
+    "t": "p",
+    "x": "Mujâhid a dit : « Ghâsiq » est la nuit, « idhâ waqab » : le coucher du soleil. Al-Bukhari l'a rapporté de lui, et Ibn Abî Najîḥ l'a rapporté de lui. Et c'est ce qu'ont dit Ibn Abbas, Muḥammad ibn Ka‘b al-Quraẓî, ad-Daḥḥâk, Khuṣayf, al-Ḥasan et Qatâda : c'est la nuit lorsqu'elle arrive avec son obscurité."
+   },
+   {
+    "t": "p",
+    "x": "Az-Zuhrî a dit, au sujet de « wa min sharri ghâsiqin idhâ waqab » : le soleil lorsqu'il se couche. Abû al-Muhazzim a rapporté qu'Abû Hurayra a dit, au sujet de « wa min sharri ghâsiqin idhâ waqab » : « Une étoile. » Ibn Zayd a dit : les Arabes disaient : le « ghâsiq » est le coucher des Pléiades ; les maladies et les épidémies se multipliaient à leur coucher et disparaissaient à leur lever."
+   },
+   {
+    "t": "p",
+    "x": "Ibn Jarir a dit : d'autres ont dit : c'est la lune. Je dis : le principal appui de ceux qui ont cet avis est ce qu'a rapporté l'imam Aḥmad : ‘Â’isha, qu'Allah l'agrée, a dit : le Messager d'Allah ﷺ me prit par la main, me montra la lune lorsqu'elle se levait, et dit :"
+   },
+   {
+    "t": "h",
+    "ar": "تعوذي بالله من شر هذا الغاسق إذا وقب",
+    "fr": "Cherche refuge auprès d'Allah contre le mal de ce « ghâsiq lorsqu'il survient ».",
+    "ref": "Aḥmad, d'après ‘Â’isha",
+    "g": "sahih",
+    "gt": "Ḥasan ṣaḥîḥ — selon at-Tirmidhi"
+   },
+   {
+    "t": "p",
+    "x": "At-Tirmidhi et an-Nasâ’î l'ont rapporté dans le livre du tafsir de leurs Sunan, et at-Tirmidhi a dit : ḥasan ṣaḥîḥ."
+   }
+  ],
+  [
+   {
+    "t": "h3",
+    "x": "« Celles qui soufflent sur les nœuds »"
+   },
+   {
+    "t": "p",
+    "x": "Mujâhid, ‘Ikrima, al-Ḥasan, Qatâda et ad-Daḥḥâk ont dit : c'est-à-dire les sorcières. Mujâhid a dit : lorsqu'elles récitent des incantations et soufflent sur les nœuds."
+   },
+   {
+    "t": "p",
+    "x": "Et dans l'autre hadith : Jibrîl vint au Messager d'Allah ﷺ et dit : « Es-tu souffrant, ô Muḥammad ? » Il dit :"
+   },
+   {
+    "t": "h",
+    "ar": "نعم",
+    "fr": "Oui.",
+    "ref": "Hadith cité par Ibn Kathir (« dans l'autre hadith »)",
+    "g": "none",
+    "gt": "Grade non précisé par Ibn Kathir"
+   },
+   {
+    "t": "p",
+    "x": "Il dit :"
+   },
+   {
+    "t": "h",
+    "ar": "باسم الله أرقيك، من كل داء يؤذيك، ومن شر كل حاسد وعين، الله يشفيك",
+    "fr": "Au nom d'Allah, je récite sur toi une formule de protection, contre toute maladie qui te nuit, et contre le mal de tout envieux et de tout mauvais œil ; qu'Allah te guérisse.",
+    "ref": "Parole de Jibrîl, dans le hadith cité par Ibn Kathir",
+    "g": "none",
+    "gt": "Grade non précisé par Ibn Kathir"
+   },
+   {
+    "t": "h3",
+    "x": "Le hadith de ‘Â’isha dans al-Bukhari"
+   },
+   {
+    "t": "p",
+    "x": "Al-Bukhari a rapporté dans le « Livre de la médecine » de son Ṣaḥîḥ, d'après ‘Â’isha, qui a dit : le Messager d'Allah ﷺ fut ensorcelé, au point qu'il croyait aller vers ses épouses alors qu'il n'y allait pas — Sufyân a dit : et c'est la pire forme de sorcellerie, lorsqu'il en est ainsi — et il dit :"
+   },
+   {
+    "t": "h",
+    "ar": "يا عائشة، أعلمت أن الله قد أفتاني فيما استفتيته فيه؟ أتاني رجلان فقعد أحدهما عند رأسي، والآخر عند رجلي، فقال الذي عند رأسي للآخر: ما بال الرجل؟ قال: مطبوب. قال: ومن طبه؟ قال: لبيد بن أعصم ـ رجل من بني زريق حليف ليهود، كان منافقاً ـ قال: وفيم؟ قال: في مشط ومشاقة. قال: وأين؟ قال: في جف طلعة ذكر تحت راعوفة في بئر ذروان",
+    "fr": "Ô ‘Â’isha, sais-tu qu'Allah m'a répondu au sujet de ce sur quoi je L'ai interrogé ? Deux hommes sont venus à moi ; l'un s'est assis à ma tête et l'autre à mes pieds. Celui qui était à ma tête dit à l'autre : « Qu'a cet homme ? » Il dit : « Il est ensorcelé. » Il dit : « Et qui l'a ensorcelé ? » Il dit : « Labîd ibn A‘ṣam » — un homme des Banû Zurayq, allié des juifs, qui était hypocrite. Il dit : « Et avec quoi ? » Il dit : « Avec un peigne et des cheveux tombés du peigne. » Il dit : « Et où ? » Il dit : « Dans l'enveloppe de la spathe d'un palmier mâle, sous une pierre dans le puits de Dharwân. »",
+    "ref": "Al-Bukhari (Livre de la médecine), d'après ‘Â’isha",
+    "g": "sahih",
+    "gt": "Ṣaḥîḥ — rapporté par al-Bukhari"
+   },
+   {
+    "t": "p",
+    "x": "Elle a dit : le Prophète ﷺ vint au puits et l'en fit sortir, et il dit :"
+   },
+   {
+    "t": "h",
+    "ar": "هذه البئر التي أريتها، وكأن ماءها نقاعة الحناء، وكأن نخلها رؤوس الشياطين",
+    "fr": "Voici le puits qui m'a été montré ; c'était comme si son eau était une infusion de henné, et comme si ses palmiers étaient des têtes de démons.",
+    "ref": "Al-Bukhari, d'après ‘Â’isha",
+    "g": "sahih",
+    "gt": "Ṣaḥîḥ — rapporté par al-Bukhari"
+   },
+   {
+    "t": "p",
+    "x": "Il dit : on le fit sortir. Elle a dit : je dis : « Pourquoi pas… ? » — Ibn Kathir explique ce mot ainsi : « أي: تنشّرت؟ » (laissé en arabe, voir les notes). Il dit :"
+   },
+   {
+    "t": "h",
+    "ar": "أما الله فقد شفاني، وأكره أن أثير على أحد من الناس شراً",
+    "fr": "Quant à Allah, Il m'a guéri, et je n'aime pas susciter du mal contre qui que ce soit parmi les gens.",
+    "ref": "Al-Bukhari, d'après ‘Â’isha",
+    "g": "sahih",
+    "gt": "Ṣaḥîḥ — rapporté par al-Bukhari"
+   },
+   {
+    "t": "p",
+    "x": "Muslim l'a rapporté, et Aḥmad l'a rapporté."
+   }
+  ],
+  [
+   {
+    "t": "p",
+    "x": "Ibn Kathir ne commente pas ce verset séparément dans cette édition."
+   }
+  ]
+ ],
+ "notes": [
+  "Méthode : traduction faite depuis l'arabe d'Ibn Kathir (édition Dar Ibn Hazm), puis comparée à Harakat et à la traduction anglaise (Darussalam) ; une phrase n'est gardée que si tout son contenu est confirmé par au moins l'une des deux, sinon elle est supprimée en entier. Versets : texte uthmani et traduction de Muhammad Hamidullah (Tanzil.net). Degrés des hadiths : uniquement ceux que donne Ibn Kathir (ou qu'il cite d'at-Tirmidhi). Quand ma traduction de l'arabe concorde avec celle de Harakat mais que l'anglais diffère, c'est la version confirmée par Harakat qui est préférée (l'anglais est lui-même une traduction, ce qui ferait une double traduction). Les hadiths qu'Ibn Kathir juge faibles (ḍa‘îf) ou rejetés (munkar) ne sont pas mentionnés.",
+  "Ibn Kathir et la traduction anglaise disent que les deux sourates sont médinoises ; Harakat écrit « révélée à La Mecque ». C'est l'avis d'Ibn Kathir qui est affiché.",
+  "Désaccords et passages retirés, à trancher par toi :",
+  "— Ka‘b al-Aḥbâr : l'arabe dit que al-falaq est « une demeure (bayt) en Enfer », Harakat « une vallée » ; l'anglais n'a pas ce passage. Retiré.",
+  "— La conclusion d'Ibn Kathir sur al-falaq (« c'est l'avis correct, et c'est le choix d'al-Bukhari ») : Harakat confirme « il s'agit de l'aube » mais pas la mention d'al-Bukhari ; la phrase est donc retirée en entier.",
+  "— Hadith de ‘Â’isha (al-Bukhari), « أفلا؟ أي: تنشّرت » : l'anglais traduit « ne vas-tu pas rendre cela public ? », Harakat « tu ne les as donc pas dispersés ? ». Les deux ne concordent pas : l'explication d'Ibn Kathir est laissée en arabe.",
+  "— Dans le récit d'Aḥmad d'après ‘Uqba, l'arabe contient deux fois « ne vas-tu pas monter ? » avec, entre les deux, « j'eus trop de respect pour le Messager d'Allah ﷺ pour monter » ; l'anglais et Harakat ne donnent qu'un seul appel. Ce passage est retiré.",
+  "— Retirés car absents des deux traductions : l'ordre de réciter les mu‘awwidhât après chaque prière (at-Tirmidhi : gharîb), ad-Daḥḥâk, Zayd ibn ‘Alî, ‘Aṭiyya et Qatâda, les deux autres formulations du hadith de la lune, la conciliation des avis, Ṭâwus, la remarque d'Ibn Kathir sur la guérison, le hadith de Zayd ibn Arqam et le récit des « six mois ».",
+  "— La traduction anglaise contient en plus des hadiths (Ibn ‘Âbis al-Juhanî, ‘Â’isha d'après Mâlik, Abû Sa‘îd sur le mauvais œil) que je n'ai pas trouvés dans l'édition arabe Dar Ibn Hazm : ils ne sont pas ajoutés."
+ ],
+ "source": "Tafsîr al-Qur’ân al-‘Aẓîm d'Ibn Kathir, éd. Dar Ibn Hazm, p. 2051-2055. Traduction française faite depuis l'arabe, sans les chaînes de transmission ; sens vérifié avec la traduction d'Ahmad Harakat et la traduction anglaise abrégée (Darussalam) ; seules les phrases confirmées sont gardées.",
+ "verified2": true
+}

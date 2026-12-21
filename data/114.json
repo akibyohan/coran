@@ -1,0 +1,247 @@
+{
+ "n": 114,
+ "name": "an-Nâs",
+ "fr_name": "Les Hommes",
+ "type": "médinoise selon Ibn Kathir",
+ "ar": [
+  "قُلۡ أَعُوذُ بِرَبِّ ٱلنَّاسِ",
+  "مَلِكِ ٱلنَّاسِ",
+  "إِلَٰهِ ٱلنَّاسِ",
+  "مِن شَرِّ ٱلۡوَسۡوَاسِ ٱلۡخَنَّاسِ",
+  "ٱلَّذِي يُوَسۡوِسُ فِي صُدُورِ ٱلنَّاسِ",
+  "مِنَ ٱلۡجِنَّةِ وَٱلنَّاسِ"
+ ],
+ "tl": [
+  "Qul aAAoothu birabbi alnnasi",
+  "Maliki alnnasi",
+  "Ilahi alnnasi",
+  "Min sharri alwaswasi alkhannasi",
+  "Allathee yuwaswisu fee sudoori alnnasi",
+  "Mina aljinnati wa alnnasm"
+ ],
+ "tl_src": "Tanzil.net (en.transliteration)",
+ "fr": [
+  "Dis: «Je cherche protection auprès du Seigneur des hommes",
+  "Le Souverain des hommes",
+  "Dieu des hommes",
+  "contre le mal du mauvais conseiller, furtif",
+  "qui souffle le mal dans les poitrines des hommes",
+  "qu'il (le conseiller) soit un djinn, ou un être humain»"
+ ],
+ "fr_src": "Traduction du sens des versets : Muhammad Hamidullah (source : Tanzil.net)",
+ "intro": [
+  {
+   "t": "p",
+   "x": "Ibn Kathir commente cette sourate avec la précédente ; il écrit que les deux sont médinoises. Les hadiths sur leur mérite se trouvent dans l'introduction de la sourate al-Falaq (113)."
+  }
+ ],
+ "v": [
+  [
+   {
+    "t": "h3",
+    "x": "Trois attributs du Seigneur"
+   },
+   {
+    "t": "p",
+    "x": "Ibn Kathir commente les versets 1 à 3 ensemble : ce sont trois des attributs du Seigneur, à Lui la puissance et la majesté : la Seigneurie (ar-rubûbiyya), la Royauté (al-mulk) et la Divinité (al-ilâhiyya). Il est donc le Seigneur de toute chose, son Roi et son Dieu ; toutes les choses sont créées par Lui, Lui appartiennent et sont Ses serviteurs. Il a donc ordonné à celui qui cherche refuge de chercher refuge auprès de Celui qui est décrit par ces attributs, contre le mal du tentateur furtif (al-waswâs al-khannâs), qui est le démon chargé de l'homme. Car il n'y a personne parmi les fils d'Adam qui n'ait un compagnon (qarîn) qui lui embellit les turpitudes et qui ne ménage aucun effort pour le corrompre. Et celui qui est préservé est celui qu'Allah préserve. (La suite est donnée au verset 4.)"
+   }
+  ],
+  [
+   {
+    "t": "p",
+    "x": "Voir le verset 1 : Ibn Kathir commente les versets 1 à 3 ensemble."
+   }
+  ],
+  [
+   {
+    "t": "p",
+    "x": "Voir le verset 1 : Ibn Kathir commente les versets 1 à 3 ensemble."
+   }
+  ],
+  [
+   {
+    "t": "h3",
+    "x": "Le tentateur furtif"
+   },
+   {
+    "t": "p",
+    "x": "Il est établi dans le Ṣaḥîḥ :"
+   },
+   {
+    "t": "h",
+    "ar": "ما منكم من أحد إلا وقد وكل به قرينه",
+    "fr": "Il n'y a aucun d'entre vous à qui n'ait été attaché son compagnon.",
+    "ref": "« Le Ṣaḥîḥ » (cité ainsi par Ibn Kathir)",
+    "g": "sahih",
+    "gt": "Ṣaḥîḥ — « établi dans le Ṣaḥîḥ » (Ibn Kathir)"
+   },
+   {
+    "t": "p",
+    "x": "Ils dirent : « Et toi, ô Messager d'Allah ? » Il dit :"
+   },
+   {
+    "t": "h",
+    "ar": "نعم، إلا أن الله أعانني عليه، فأسلم، فلا يأمرني إلا بخير",
+    "fr": "Oui, mais Allah m'a aidé contre lui ; il s'est soumis, et il ne m'ordonne que le bien.",
+    "ref": "« Le Ṣaḥîḥ » (cité ainsi par Ibn Kathir)",
+    "g": "sahih",
+    "gt": "Ṣaḥîḥ — « établi dans le Ṣaḥîḥ » (Ibn Kathir)"
+   },
+   {
+    "t": "p",
+    "x": "Et il est établi dans le Ṣaḥîḥ, d'après Anas, dans le récit de la visite de Ṣafiyya au Prophète ﷺ alors qu'il était en retraite à la mosquée, et de sa sortie avec elle de nuit pour la raccompagner chez elle : deux hommes des Anṣâr le rencontrèrent, et lorsqu'ils virent le Messager d'Allah ﷺ, ils pressèrent le pas. Le Messager d'Allah ﷺ dit :"
+   },
+   {
+    "t": "h",
+    "ar": "على رسلكما، إنها صفية بنت حيي",
+    "fr": "Doucement ! C'est Ṣafiyya bint Ḥuyayy.",
+    "ref": "« Le Ṣaḥîḥ », d'après Anas (cité ainsi par Ibn Kathir)",
+    "g": "sahih",
+    "gt": "Ṣaḥîḥ — « établi dans le Ṣaḥîḥ » (Ibn Kathir)"
+   },
+   {
+    "t": "p",
+    "x": "Ils dirent : « Gloire à Allah, ô Messager d'Allah ! » Il dit :"
+   },
+   {
+    "t": "h",
+    "ar": "إن الشيطان يجري من ابن آدم مجرى الدم، وإني خشيت أن يقذف في قلوبكما شيئاً، أو قال: شراً",
+    "fr": "Le démon circule dans le fils d'Adam là où circule le sang, et j'ai craint qu'il ne jette dans vos cœurs quelque chose — ou il a dit : du mal.",
+    "ref": "« Le Ṣaḥîḥ », d'après Anas (cité ainsi par Ibn Kathir)",
+    "g": "sahih",
+    "gt": "Ṣaḥîḥ — « établi dans le Ṣaḥîḥ » (Ibn Kathir)"
+   },
+   {
+    "t": "p",
+    "x": "Le ḥâfiẓ Abû Ya‘lâ al-Mawṣilî a rapporté, d'après Anas ibn Mâlik, que le Messager d'Allah ﷺ a dit :"
+   },
+   {
+    "t": "h",
+    "ar": "إن الشيطان واضع خطمه على قلب ابن آدم، فإن ذكر خنس، وإن نسي التقم قلبه، فذلك الوسواس الخناس",
+    "fr": "Le démon pose son museau sur le cœur du fils d'Adam : s'il mentionne [Allah], il se retire ; et s'il oublie, il engloutit son cœur. C'est cela le tentateur furtif.",
+    "ref": "Abû Ya‘lâ al-Mawṣilî, d'après Anas ibn Mâlik — Ibn Kathir : « gharîb »",
+    "g": "none",
+    "gt": "Gharîb (isolé) — selon Ibn Kathir"
+   },
+   {
+    "t": "p",
+    "x": "Gharîb."
+   },
+   {
+    "t": "p",
+    "x": "Sa‘îd ibn Jubayr a rapporté qu'Ibn Abbas a dit, au sujet de Sa parole « al-waswâs » : « Le démon est accroupi sur le cœur du fils d'Adam ; lorsqu'il est distrait et inattentif, il lui souffle le mal, et lorsqu'il mentionne Allah, il se retire. » Et Mujâhid et Qatâda ont dit de même."
+   }
+  ],
+  [
+   {
+    "t": "h3",
+    "x": "Dans les poitrines des hommes"
+   },
+   {
+    "t": "p",
+    "x": "Et Sa parole « alladhî yuwaswisu fî ṣudûri n-nâs » : cela concerne-t-il seulement les fils d'Adam, comme c'est le sens apparent, ou concerne-t-il les fils d'Adam et les djinns ? Il y a là deux avis, et ils [les djinns] seraient alors inclus dans le mot « an-nâs » (les hommes) par prédominance. Ibn Jarir a dit : on a employé pour eux [l'expression] « des hommes d'entre les djinns » ; il n'est donc pas étrange de leur appliquer le mot « an-nâs »."
+   }
+  ],
+  [
+   {
+    "t": "h3",
+    "x": "« D'entre les djinns et les hommes »"
+   },
+   {
+    "t": "p",
+    "x": "Et Sa parole « mina l-jinnati wa n-nâs » : est-ce une précision de Sa parole « alladhî yuwaswisu fî ṣudûri n-nâs », puis Il les a précisés en disant « mina l-jinnati wa n-nâs » ? Cela renforce le second avis. Et on a dit : Sa parole « mina l-jinnati wa n-nâs » explique celui qui souffle le mal dans les poitrines des hommes, parmi les démons des hommes et des djinns, comme Il a dit, exalté soit-Il :"
+   },
+   {
+    "t": "q",
+    "ar": "وَكَذَٰلِكَ جَعَلۡنَا لِكُلِّ نَبِيٍّ عَدُوّٗا شَيَٰطِينَ ٱلۡإِنسِ وَٱلۡجِنِّ يُوحِي بَعۡضُهُمۡ إِلَىٰ بَعۡضٖ زُخۡرُفَ ٱلۡقَوۡلِ غُرُورٗاۚ وَلَوۡ شَآءَ رَبُّكَ مَا فَعَلُوهُۖ فَذَرۡهُمۡ وَمَا يَفۡتَرُونَ ﴿١١٢﴾",
+    "fr": "Ainsi, à chaque prophète avons-Nous assigné un ennemi: des diables d'entre les hommes et les djinns, qui s'inspirent trompeusement les uns aux autres des paroles enjolivées. Si ton Seigneur avait voulu, ils ne l'auraient pas fait; laisse-les donc avec ce qu'ils inventent",
+    "ref": "al-An‘âm 6:112",
+    "part": false
+   },
+   {
+    "t": "p",
+    "x": "Et comme l'a rapporté l'imam Aḥmad, d'après Abû Dharr, qui a dit : je vins au Messager d'Allah ﷺ alors qu'il était dans la mosquée, et je m'assis. Il dit :"
+   },
+   {
+    "t": "h",
+    "ar": "يا أبا ذر، هل صليت؟",
+    "fr": "Ô Abû Dharr, as-tu prié ?",
+    "ref": "Aḥmad, d'après Abû Dharr ; an-Nasâ’î l'a aussi rapporté",
+    "g": "none",
+    "gt": "Grade non précisé par Ibn Kathir"
+   },
+   {
+    "t": "p",
+    "x": "Je dis : « Non. » Il dit :"
+   },
+   {
+    "t": "h",
+    "ar": "قم فصل",
+    "fr": "Lève-toi et prie.",
+    "ref": "Aḥmad, d'après Abû Dharr",
+    "g": "none",
+    "gt": "Grade non précisé par Ibn Kathir"
+   },
+   {
+    "t": "p",
+    "x": "Il dit : je me levai et priai, puis je m'assis, et il dit :"
+   },
+   {
+    "t": "h",
+    "ar": "يا أبا ذر، تعوذ بالله من شر شياطين الإنس والجن",
+    "fr": "Ô Abû Dharr, cherche refuge auprès d'Allah contre le mal des démons d'entre les hommes et les djinns.",
+    "ref": "Aḥmad, d'après Abû Dharr",
+    "g": "none",
+    "gt": "Grade non précisé par Ibn Kathir"
+   },
+   {
+    "t": "p",
+    "x": "Il dit : je dis : « Ô Messager d'Allah, les hommes ont-ils des démons ? » Il dit :"
+   },
+   {
+    "t": "h",
+    "ar": "نعم",
+    "fr": "Oui.",
+    "ref": "Aḥmad, d'après Abû Dharr",
+    "g": "none",
+    "gt": "Grade non précisé par Ibn Kathir"
+   },
+   {
+    "t": "p",
+    "x": "La suite de ce long hadith n'est pas affichée : sa traduction n'est confirmée ni par Harakat ni par la traduction anglaise."
+   },
+   {
+    "t": "h3",
+    "x": "Les mauvaises pensées"
+   },
+   {
+    "t": "p",
+    "x": "L'imam Aḥmad a rapporté qu'Ibn Abbas a dit : un homme vint au Prophète ﷺ et dit : « Ô Messager d'Allah, je me dis en moi-même une chose telle que tomber du ciel me serait plus cher que d'en parler. » Il dit : le Prophète ﷺ dit :"
+   },
+   {
+    "t": "h",
+    "ar": "الله أكبر الله أكبر، الحمد لله الذي رد كيده إلى الوسوسة",
+    "fr": "Allah est le plus grand, Allah est le plus grand ! Louange à Allah qui a réduit sa ruse à de simples suggestions.",
+    "ref": "Aḥmad, d'après Ibn Abbas ; aussi Abû Dâwûd et an-Nasâ’î",
+    "g": "none",
+    "gt": "Grade non précisé par Ibn Kathir"
+   },
+   {
+    "t": "p",
+    "x": "Abû Dâwûd et an-Nasâ’î l'ont rapporté. Fin du tafsir, à Allah la louange et la grâce, et louange à Allah, Seigneur des mondes."
+   }
+  ]
+ ],
+ "notes": [
+  "Méthode : traduction faite depuis l'arabe d'Ibn Kathir (édition Dar Ibn Hazm), puis comparée à Harakat et à la traduction anglaise (Darussalam) ; une phrase n'est gardée que si tout son contenu est confirmé par au moins l'une des deux, sinon elle est supprimée en entier. Versets : texte uthmani et traduction de Muhammad Hamidullah (Tanzil.net). Degrés des hadiths : uniquement ceux que donne Ibn Kathir (ou qu'il cite d'at-Tirmidhi). Quand ma traduction de l'arabe concorde avec celle de Harakat mais que l'anglais diffère, c'est la version confirmée par Harakat qui est préférée (l'anglais est lui-même une traduction, ce qui ferait une double traduction). Les hadiths qu'Ibn Kathir juge faibles (ḍa‘îf) ou rejetés (munkar) ne sont pas mentionnés.",
+  "Ibn Kathir et la traduction anglaise disent que la sourate est médinoise ; Harakat écrit « révélée à La Mecque ».",
+  "Désaccords et passages retirés, à trancher par toi :",
+  "— Hadith d'Abû Ya‘lâ (« le démon pose son museau… ») : il n'est que dans Harakat, qui ne dit pas qu'Ibn Kathir le juge « gharîb » (isolé) ; le jugement est gardé ici car c'est un mot arabe d'Ibn Kathir, non traduit.",
+  "— Hadith d'Abû Dharr : seul le début est confirmé (par Harakat) ; la suite n'est pas affichée. Harakat met « As-tu demandé refuge… ? » là où l'arabe a l'impératif « تعوّذ » (cherche refuge), et ajoute « les génies » dans la question « les hommes ont-ils des démons ? ».",
+  "— Al-‘Awfî d'après Ibn Abbas : l'anglais dit « il souffle le mal, puis lorsqu'on lui obéit il se retire », ma traduction de l'arabe disait « il ordonne » ; la phrase est retirée.",
+  "— Harakat présente le dernier verset comme affirmant que le tentateur s'attache aux djinns comme aux hommes ; Ibn Kathir et l'anglais exposent deux avis. C'est ce qui est affiché.",
+  "— Retirés car absents des deux traductions : le hadith de l'ânesse (« ne dis pas : que le démon périsse ! ») et le commentaire d'Ibn Kathir qui suit."
+ ],
+ "source": "Tafsîr al-Qur’ân al-‘Aẓîm d'Ibn Kathir, éd. Dar Ibn Hazm, p. 2055-2056. Traduction française faite depuis l'arabe, sans les chaînes de transmission ; sens vérifié avec la traduction d'Ahmad Harakat et la traduction anglaise abrégée (Darussalam) ; seules les phrases confirmées sont gardées.",
+ "verified2": true
+}
